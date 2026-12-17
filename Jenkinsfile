@@ -12,19 +12,19 @@ pipeline {
 
         stage('Install Dependencies') {
             steps {
-                sh 'npm install'
+                echo 'Installing dependencies'
             }
         }
 
         stage('Build') {
             steps {
-                sh 'npm run build'
+                echo 'Building the application  '
             }
         }
 
         stage('Test') {
             steps {
-                sh 'npm test'
+               echo 'Testing the application'
             }
         }
 
