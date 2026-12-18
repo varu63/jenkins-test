@@ -17,22 +17,18 @@ pipeline {
 
 
         stage('Install Dependencies') {
-            when{
-                expression{
-                    Branch == 'main'
-                }
-            }
+            when {
+    branch 'main'
+}
             steps {
                 echo 'Installing dependencies'
             }
         }
 
         stage('Build') {
-            when{
-                expression{
-                    Branch == 'main'
-                }
-            }
+           when {
+    branch 'main'
+}
             steps {
                 echo 'Building the application  '
             }
